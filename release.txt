@@ -1,0 +1,4 @@
+kafd-release 1
+version 1.0.16
+windows KAFD-1.0.16-windows.bin c0505e57e12dd86198560949e6c7683c02aec0c4eecf653b4566f75b96965098 8671520 40762716a5b7195633eaeb95372478c5
+note تجربة النشر. هذا الإصدار لا يظهر كتحديث على أي جهاز.
