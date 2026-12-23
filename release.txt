@@ -1,4 +1,6 @@
 kafd-release 1
-version 1.0.16
-windows KAFD-1.0.16-windows.bin c0505e57e12dd86198560949e6c7683c02aec0c4eecf653b4566f75b96965098 8671520 40762716a5b7195633eaeb95372478c5
-note تجربة النشر. هذا الإصدار لا يظهر كتحديث على أي جهاز.
+version 1.0.20
+windows KAFD-1.0.20-windows.bin e58e28d039300fbb46d8fa0a8ced8fa474c7400e3a0b3bdc814caf21f3f2e00f 9005408 15c83d82121f8e5f4e4a513aa8932ee4
+note شكل جديد لشاشات كافد
+note كافد يفتح في نافذته الخاصة
+note زر «ترحيل على المنظومة» لملفي المبيعات والمشتريات
