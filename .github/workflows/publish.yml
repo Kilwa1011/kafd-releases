@@ -1,0 +1,26 @@
+# كل رفع لملف release.txt يطلب موافقة صاحب البرنامج في بيئة publish. المفتاح لا يُقرأ قبل الموافقة.
+name: نشر تحديث كافد
+run-name: ${{ github.event.head_commit.message }}
+on:
+  push:
+    branches: [main]
+    paths: [release.txt]
+permissions: {contents: write}
+concurrency: {group: publish}
+jobs:
+  publish:
+    name: توقيع ونشر
+    runs-on: ubuntu-latest
+    environment: publish
+    timeout-minutes: 10
+    steps:
+      - name: نسخة من الملفات
+        run: git clone -q "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" . && git checkout -q -B main "$GITHUB_SHA"
+      - name: توقيع
+        env: {SIGNING_KEY: "${{ secrets.SIGNING_KEY }}"}
+        run: bash sign.sh
+      - name: نشر
+        run: |
+          git add update.txt
+          git -c user.name=KAFD -c user.email=noreply@github.com commit -qm "نشر $(sed -n 's/^version //p' release.txt)"
+          git push -q origin main
