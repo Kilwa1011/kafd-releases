@@ -1,5 +1,4 @@
 kafd-trial-release 1
-version 1.0.24
-file KAFD-Trial-1.0.24.exe af66228dc9441c3f01916683ada989f2b305bca6fbebb057162d92ef61ded797 993792
-note تحديث تجريبي للتأكد من وصول التحديثات
-note شريط العنوان صار يتبع المظهر حالًا
+version 1.0.25
+file KAFD-Trial-1.0.25.exe fa1bd5ed767c47888d42b31d1f3508a71414c92023dd096a9fe80995928a1008 993792
+note إصلاح خطأ كان يمنع ظهور نوافذ التأكيد والتحديث
